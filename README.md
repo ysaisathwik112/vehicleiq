@@ -166,5 +166,3 @@ Measured numbers (and what was **not** measured) are in [`docs/performance.md`](
 ## Future extension points
 Detector/damage model training pipeline, fine-grained make/model classifier, persistent storage backend, auth, Qdrant/semantic embeddings, multi-camera and AR clients.
 
-## License
-No license selected — add one before publishing.
