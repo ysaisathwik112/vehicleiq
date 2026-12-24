@@ -1,0 +1,20 @@
+{
+ "vehicle_id": "generic_sedan",
+ "category": "car",
+ "body_type": "sedan",
+ "fuel_type": "petrol",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "automatic_transmission": true,
+  "manual_transmission": false,
+  "manual_clutch": false,
+  "abs": true,
+  "airbags": true,
+  "adas": true,
+  "turbocharger": false,
+  "pickup_bed": false
+ },
+ "style": "sedan"
+}

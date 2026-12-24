@@ -1,0 +1,2 @@
+# OBD-II basics
+OBD-II exposes live parameters such as engine speed, vehicle speed, coolant temperature and load, plus diagnostic trouble codes (DTCs). Codes beginning with P relate to the powertrain, B to body, C to chassis and U to network. A code points to a circuit or condition to investigate, not to a part that must be replaced. A pending code can clear itself; a stored code indicates a recurring fault.

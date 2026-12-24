@@ -1,0 +1,23 @@
+{
+ "vehicle_id": "generic_electric_motorcycle",
+ "category": "bike",
+ "body_type": "electric",
+ "fuel_type": "electric",
+ "capabilities": {
+  "combustion_engine": false,
+  "electric_powertrain": true,
+  "hybrid_system": false,
+  "turbocharger": false,
+  "manual_transmission": false,
+  "manual_clutch": false,
+  "automatic_transmission": false,
+  "chain_drive": false,
+  "belt_drive": true,
+  "shaft_drive": false,
+  "abs": true,
+  "airbags": false,
+  "adas": false,
+  "fairing": false
+ },
+ "style": "electric"
+}

@@ -1,0 +1,749 @@
+[
+ {
+  "component_id": "body",
+  "name": "Body / Panels",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Outer structure and panels"
+ },
+ {
+  "component_id": "frame",
+  "name": "Frame / Chassis",
+  "system": "structure",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Primary load-bearing structure"
+ },
+ {
+  "component_id": "wheel",
+  "name": "Wheels",
+  "system": "wheels",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Transfer load and traction to road"
+ },
+ {
+  "component_id": "tire",
+  "name": "Tires",
+  "system": "wheels",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Contact patch with road"
+ },
+ {
+  "component_id": "headlight",
+  "name": "Headlight",
+  "system": "lighting",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Forward illumination"
+ },
+ {
+  "component_id": "tail_light",
+  "name": "Tail light",
+  "system": "lighting",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Rear visibility and braking signal"
+ },
+ {
+  "component_id": "indicator",
+  "name": "Turn indicators",
+  "system": "lighting",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Signal direction change"
+ },
+ {
+  "component_id": "mirror",
+  "name": "Mirrors",
+  "system": "visibility",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Rear/side visibility"
+ },
+ {
+  "component_id": "license_plate",
+  "name": "License plate",
+  "system": "body",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Registration identification"
+ },
+ {
+  "component_id": "brake_disc",
+  "name": "Brake disc",
+  "system": "braking",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Converts kinetic energy to heat"
+ },
+ {
+  "component_id": "brake_caliper",
+  "name": "Brake caliper",
+  "system": "braking",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Clamps pads against disc"
+ },
+ {
+  "component_id": "suspension",
+  "name": "Suspension",
+  "system": "suspension",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Absorbs road irregularities"
+ },
+ {
+  "component_id": "windshield",
+  "name": "Windshield & glass",
+  "system": "glass",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Forward glazing"
+ },
+ {
+  "component_id": "door",
+  "name": "Doors",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Occupant access"
+ },
+ {
+  "component_id": "hood",
+  "name": "Hood / Bonnet",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Covers front compartment"
+ },
+ {
+  "component_id": "bumper",
+  "name": "Bumpers",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Low-speed impact absorption"
+ },
+ {
+  "component_id": "spoiler",
+  "name": "Spoiler",
+  "system": "aero",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": true,
+  "safety_critical": false,
+  "function": "Aerodynamic aid (not on all vehicles)"
+ },
+ {
+  "component_id": "handlebar",
+  "name": "Handlebar",
+  "system": "steering",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Steering input"
+ },
+ {
+  "component_id": "fork",
+  "name": "Front fork",
+  "system": "suspension",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Front suspension and steering"
+ },
+ {
+  "component_id": "swingarm",
+  "name": "Swingarm",
+  "system": "structure",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Rear wheel pivot"
+ },
+ {
+  "component_id": "instrument_cluster",
+  "name": "Instrument cluster",
+  "system": "electrical",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Driver information"
+ },
+ {
+  "component_id": "engine",
+  "name": "Combustion engine",
+  "system": "powertrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "combustion_engine"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Produces power from fuel"
+ },
+ {
+  "component_id": "fuel_system",
+  "name": "Fuel system",
+  "system": "powertrain",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [
+   "combustion_engine"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Stores and delivers fuel"
+ },
+ {
+  "component_id": "exhaust",
+  "name": "Exhaust",
+  "system": "powertrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "combustion_engine"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Routes exhaust gases"
+ },
+ {
+  "component_id": "radiator",
+  "name": "Radiator",
+  "system": "cooling",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "combustion_engine"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Engine heat rejection"
+ },
+ {
+  "component_id": "turbocharger",
+  "name": "Turbocharger",
+  "system": "powertrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "combustion_engine",
+   "turbocharger"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": true,
+  "safety_critical": false,
+  "function": "Forced induction"
+ },
+ {
+  "component_id": "manual_gearbox",
+  "name": "Manual transmission",
+  "system": "drivetrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "manual_transmission"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Driver-selected gear ratios"
+ },
+ {
+  "component_id": "clutch",
+  "name": "Manual clutch",
+  "system": "drivetrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "manual_clutch"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Disconnects engine from gearbox"
+ },
+ {
+  "component_id": "auto_gearbox",
+  "name": "Automatic transmission",
+  "system": "drivetrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "automatic_transmission"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Automatic ratio selection"
+ },
+ {
+  "component_id": "chain_drive",
+  "name": "Chain and sprocket",
+  "system": "drivetrain",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [
+   "chain_drive"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Chain final drive"
+ },
+ {
+  "component_id": "belt_drive",
+  "name": "Drive belt",
+  "system": "drivetrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "belt_drive"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Belt final drive"
+ },
+ {
+  "component_id": "shaft_drive",
+  "name": "Drive shaft",
+  "system": "drivetrain",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "shaft_drive"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Shaft final drive"
+ },
+ {
+  "component_id": "battery_12v",
+  "name": "Auxiliary battery",
+  "system": "electrical",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [
+   "electric_powertrain"
+  ],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Starting and accessory power"
+ },
+ {
+  "component_id": "traction_battery",
+  "name": "Traction battery pack",
+  "system": "ev",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "electric_powertrain"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "High-voltage energy storage"
+ },
+ {
+  "component_id": "electric_motor",
+  "name": "Electric motor",
+  "system": "ev",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "electric_powertrain"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Electric propulsion"
+ },
+ {
+  "component_id": "inverter",
+  "name": "Inverter / controller",
+  "system": "ev",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "electric_powertrain"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Power conversion and motor control"
+ },
+ {
+  "component_id": "charging_port",
+  "name": "Charging port",
+  "system": "ev",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "electric_powertrain"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "External charging interface"
+ },
+ {
+  "component_id": "hybrid_system",
+  "name": "Hybrid system",
+  "system": "ev",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "hybrid_system"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Combined ICE/electric drive"
+ },
+ {
+  "component_id": "abs_sensor",
+  "name": "ABS sensor",
+  "system": "braking",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [
+   "abs"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Wheel-speed sensing for ABS"
+ },
+ {
+  "component_id": "airbag",
+  "name": "Airbag system",
+  "system": "safety",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [
+   "airbags"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Passive occupant protection"
+ },
+ {
+  "component_id": "adas_sensors",
+  "name": "ADAS sensors",
+  "system": "adas",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [
+   "adas"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Cameras/radar/ultrasonic for driver assistance"
+ },
+ {
+  "component_id": "roof",
+  "name": "Roof",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Closes the passenger compartment and carries roof loads"
+ },
+ {
+  "component_id": "trunk",
+  "name": "Trunk / Tailgate",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Closes the luggage or load area at the rear"
+ },
+ {
+  "component_id": "fender",
+  "name": "Fenders",
+  "system": "body",
+  "vehicle_types": [
+   "car",
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Covers the wheels and limits spray and debris thrown up by the tyres"
+ },
+ {
+  "component_id": "cargo_bed",
+  "name": "Cargo bed",
+  "system": "body",
+  "vehicle_types": [
+   "car"
+  ],
+  "requires_all": [
+   "pickup_bed"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Open load area behind the cab of a pickup"
+ },
+ {
+  "component_id": "fairing",
+  "name": "Fairing / Bodywork",
+  "system": "body",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [
+   "fairing"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Shapes airflow and protects the rider and mechanical parts"
+ },
+ {
+  "component_id": "seat",
+  "name": "Seat",
+  "system": "body",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": false,
+  "function": "Supports the rider (and passenger)"
+ },
+ {
+  "component_id": "fuel_tank",
+  "name": "Fuel tank",
+  "system": "powertrain",
+  "vehicle_types": [
+   "bike"
+  ],
+  "requires_all": [
+   "combustion_engine"
+  ],
+  "requires_any": [],
+  "excludes": [],
+  "optional": false,
+  "safety_critical": true,
+  "function": "Stores the fuel for the combustion engine"
+ }
+]

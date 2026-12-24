@@ -1,0 +1,23 @@
+{
+ "vehicle_id": "generic_scooter",
+ "category": "bike",
+ "body_type": "scooter",
+ "fuel_type": "petrol",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "manual_transmission": false,
+  "manual_clutch": false,
+  "automatic_transmission": true,
+  "chain_drive": false,
+  "belt_drive": true,
+  "shaft_drive": false,
+  "abs": false,
+  "airbags": false,
+  "adas": false,
+  "turbocharger": false,
+  "fairing": true
+ },
+ "style": "scooter"
+}

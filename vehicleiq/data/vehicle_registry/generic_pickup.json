@@ -1,0 +1,20 @@
+{
+ "vehicle_id": "generic_pickup",
+ "category": "car",
+ "body_type": "pickup",
+ "fuel_type": "diesel",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "automatic_transmission": true,
+  "manual_transmission": false,
+  "manual_clutch": false,
+  "abs": true,
+  "airbags": true,
+  "adas": false,
+  "turbocharger": true,
+  "pickup_bed": true
+ },
+ "style": "pickup"
+}

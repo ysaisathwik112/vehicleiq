@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VehicleIQ AR Studio</title>
+<style>
+:root{--ink:#e8edf5;--mut:#93a0b4;--line:rgba(160,180,210,.18);--panel:rgba(14,19,30,.78);--acc:#f5c451;--blue:#5ab0ff;--ok:#4cc38a}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#05070b;color:var(--ink);font:12px/1.35 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+#stage{position:relative;width:100%;height:100%;min-height:520px;overflow:hidden;background:radial-gradient(900px 500px at 60% 30%,#16202e,#05070b)}
+#video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+#gl,#hand,#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#gl{pointer-events:auto;touch-action:none}
+#labels{position:absolute;inset:0;pointer-events:none}
+.lb{position:absolute;max-width:170px;color:#fff;text-shadow:0 1px 3px #000,0 0 6px #000;transition:opacity .25s;white-space:nowrap}
+.lb b{display:block;font-size:11px;font-weight:600}.lb span{display:block;font-size:9px;color:#c8d2e2;overflow:hidden;text-overflow:ellipsis;max-width:170px}
+.lb.sel b{color:var(--acc)}
+#brand{position:absolute;left:12px;top:10px;display:flex;gap:8px;align-items:center;z-index:3}
+#brand i{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--blue),var(--acc),var(--blue));display:block;box-shadow:0 0 12px rgba(90,176,255,.5)}
+#brand b{font-size:13px}#brand small{display:block;color:var(--mut);font-size:9px}
+#panel{position:absolute;left:10px;top:44px;bottom:48px;width:214px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel);backdrop-filter:blur(10px);overflow:auto;z-index:3}
+#panel h1{font-size:18px;margin:4px 0 2px}#panel .sub{color:var(--mut);font-size:10px;margin-bottom:8px}
+.tag{display:inline-block;font-size:9px;letter-spacing:.12em;padding:2px 7px;border:1px solid var(--line);border-radius:6px;color:#c8d2e2}
+.row{display:flex;justify-content:space-between;align-items:center;margin:6px 0;color:var(--mut);font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.pill{font-size:10px;letter-spacing:.04em;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-transform:none;background:rgba(255,255,255,.05)}
+.pill.ok{color:var(--ok);border-color:rgba(76,195,138,.5);background:rgba(76,195,138,.1)}
+select,button{font:inherit;color:var(--ink);background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:8px;padding:4px 8px;cursor:pointer}
+button:hover,select:hover{border-color:var(--blue)}
+.bar{height:5px;border-radius:4px;background:rgba(255,255,255,.1);margin:2px 0 8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#5ab0ff,var(--acc))}
+input[type=range]{width:100%;accent-color:var(--acc);margin:2px 0 6px}
+.hint{font-size:9px;color:var(--mut);margin:-4px 0 8px}
+#gestures{list-style:none;padding:0;margin:6px 0 8px}#gestures li{padding:5px 8px;margin:3px 0;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.04);font-size:10px;color:#c8d2e2}
+#gestures li b{color:#fff}#gestures li.on{border-color:var(--acc);background:rgba(245,196,81,.12)}
+#btns{display:flex;gap:6px}#btns button{flex:1}
+#tele{position:absolute;right:12px;top:10px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:10px;color:#c8d2e2;text-align:right;z-index:3;font-variant-numeric:tabular-nums}
+#tools{position:absolute;right:12px;top:68px;display:grid;grid-template-columns:repeat(4,30px);gap:6px;z-index:3}
+#tools button{width:30px;height:30px;padding:0;display:grid;place-items:center;background:var(--panel);font-size:13px}#tools button.on{border-color:var(--acc);color:var(--acc)}
+#title{position:absolute;right:16px;top:23%;text-align:right;z-index:2;text-shadow:0 2px 12px #000;transition:opacity .5s;pointer-events:none}
+#title b{font-size:30px;font-weight:700;display:block}#title span{font-size:11px;color:#d5deea}
+#card{position:absolute;right:12px;bottom:54px;width:250px;padding:10px 12px;border:1px solid var(--acc);border-radius:12px;background:var(--panel);z-index:3;display:none}
+#card h3{margin:0 0 4px;font-size:13px;color:var(--acc)}#card p{margin:3px 0;font-size:10px;color:#c8d2e2}#card .warn{color:#f0b95a}
+#nav{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);z-index:3;text-align:center;max-width:calc(100% - 270px)}
+#groups{display:inline-flex;gap:2px;padding:4px 6px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+#groups button{border:0;background:transparent;font-size:10px;letter-spacing:.1em;color:var(--mut);padding:4px 10px;border-radius:8px}#groups button.on{color:#fff;background:rgba(255,255,255,.1)}
+#chips{margin-top:5px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+#chips button{display:inline-flex;gap:6px;align-items:center;font-size:10px;padding:3px 10px;border-radius:99px;background:var(--panel)}#chips button.on{border-color:var(--blue);color:#fff}
+#chips i{width:7px;height:7px;border-radius:50%;display:block}
+#toast{position:absolute;left:50%;top:14px;transform:translateX(-50%);z-index:5;padding:6px 12px;border-radius:99px;background:rgba(240,185,90,.15);border:1px solid rgba(240,185,90,.5);font-size:11px;display:none;max-width:90%}
+@media (max-width:760px){#panel{width:150px;font-size:10px}#gestures,.hint{display:none}#title b{font-size:20px}#card{width:200px}#tele{font-size:9px}}
+</style></head>
+<body>
+<div id="stage">
+  <video id="video" playsinline muted></video>
+  <canvas id="gl"></canvas><svg id="lines"></svg><div id="labels"></div><canvas id="hand"></canvas>
+  <div id="brand"><i></i><div><b>VehicleIQ AR Studio</b><small>snap · form · explode — with your hand</small></div></div>
+  <aside id="panel">
+    <span class="tag" id="gtag">VEHICLES</span><h1 id="mtitle">—</h1><div class="sub" id="msub"></div>
+    <div class="row"><span>Scene</span><span class="pill ok" id="scene">FORMED</span></div>
+    <div class="row"><span>Hand</span><span class="pill" id="handstate">No hand</span></div>
+    <div class="row"><span>Gesture sensitivity</span><select id="sens"><option value="forgiving">Forgiving</option><option value="standard" selected>Standard</option><option value="strict">Strict</option></select></div>
+    <div class="row"><span>Hand openness</span><span id="opv">0%</span></div><div class="bar"><i id="opbar"></i></div>
+    <div class="row"><span>Exploded view</span><span id="exv">0%</span></div><input id="explode" type="range" min="0" max="100" value="0" aria-label="Exploded view">
+    <div class="hint">Open your hand to pull it apart · close it to assemble. Without a camera, use this slider.</div>
+    <div class="row"><span>Gestures</span></div>
+    <ul id="gestures">
+      <li data-g="snap"><b>Snap</b> (thumb + middle finger) — summon particles / dissolve</li>
+      <li data-g="fist"><b>Fist</b> — put it together</li>
+      <li data-g="open"><b>Open slowly</b> — explode it, see inside</li>
+      <li data-g="roll"><b>Twist / raise hand</b> — rotate &amp; tilt it</li>
+      <li data-g="point"><b>Point</b> at a part to learn it · <b>pinch</b> pulls it out</li>
+      <li data-g="two"><b>Two hands</b> apart / together — zoom</li>
+      <li data-g="peace"><b>Peace</b> — jump to the next model</li>
+    </ul>
+    <div id="btns"><button id="bsnap">Snap</button><button id="bform">Form</button></div>
+  </aside>
+  <div id="tele"><div id="t1">— fps · — particles</div><div id="t2">cam — fps · hands — ms</div><div id="t3"></div></div>
+  <div id="tools">
+    <button data-t="particles" class="on" title="Particles">✦</button><button data-t="lines" class="on" title="Wireframe">▦</button>
+    <button data-t="labels" class="on" title="Labels">☰</button><button data-t="skeleton" class="on" title="Hand skeleton">✋</button>
+    <button data-t="mirror" class="on" title="Mirror camera">⇋</button><button data-t="video" class="on" title="Show camera">◉</button>
+    <button data-t="full" title="Fullscreen">⛶</button><button data-t="help" class="on" title="Show/hide gesture help">?</button>
+  </div>
+  <div id="title"><b id="ttl"></b><span id="tsub"></span></div>
+  <div id="card"><h3 id="cname"></h3><p id="cfn"></p><p class="warn" id="cwarn"></p><p id="cmeta" style="color:#93a0b4"></p></div>
+  <div id="nav"><div id="groups"></div><div id="chips"></div></div>
+  <div id="toast"></div>
+</div>
+<script src="ar.js"></script>
+</body></html>

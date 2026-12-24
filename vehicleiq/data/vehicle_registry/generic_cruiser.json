@@ -1,0 +1,23 @@
+{
+ "vehicle_id": "generic_cruiser",
+ "category": "bike",
+ "body_type": "cruiser",
+ "fuel_type": "petrol",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "manual_transmission": true,
+  "manual_clutch": true,
+  "automatic_transmission": false,
+  "chain_drive": false,
+  "belt_drive": true,
+  "shaft_drive": false,
+  "abs": true,
+  "airbags": false,
+  "adas": false,
+  "turbocharger": false,
+  "fairing": false
+ },
+ "style": "cruiser"
+}

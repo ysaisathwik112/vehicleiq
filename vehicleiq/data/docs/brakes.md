@@ -1,0 +1,2 @@
+# Braking system basics
+Disc brakes slow a vehicle by pressing friction pads against a rotating disc. Pads and discs wear with use and must be inspected periodically. Warning signs include a soft pedal, grinding or squealing noises, vibration under braking and the vehicle pulling to one side. Brakes are safety critical: have a qualified technician inspect them. Replacement limits and intervals are set by the manufacturer and are not covered by this generic document.

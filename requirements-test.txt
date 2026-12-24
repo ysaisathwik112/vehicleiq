@@ -1,0 +1,4 @@
+# Minimal set to run the stdlib+Pillow core tests (works on interpreters where numpy/pandas wheels are unavailable)
+pillow
+reportlab
+pytest

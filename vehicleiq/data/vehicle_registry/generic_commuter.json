@@ -1,0 +1,23 @@
+{
+ "vehicle_id": "generic_commuter",
+ "category": "bike",
+ "body_type": "commuter",
+ "fuel_type": "petrol",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "manual_transmission": true,
+  "manual_clutch": true,
+  "automatic_transmission": false,
+  "chain_drive": true,
+  "belt_drive": false,
+  "shaft_drive": false,
+  "abs": false,
+  "airbags": false,
+  "adas": false,
+  "turbocharger": false,
+  "fairing": false
+ },
+ "style": "commuter"
+}

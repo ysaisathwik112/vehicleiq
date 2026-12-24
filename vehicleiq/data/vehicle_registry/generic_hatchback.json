@@ -1,0 +1,20 @@
+{
+ "vehicle_id": "generic_hatchback",
+ "category": "car",
+ "body_type": "hatchback",
+ "fuel_type": "petrol",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "manual_transmission": true,
+  "manual_clutch": true,
+  "automatic_transmission": false,
+  "abs": true,
+  "airbags": true,
+  "adas": false,
+  "turbocharger": false,
+  "pickup_bed": false
+ },
+ "style": "hatchback"
+}

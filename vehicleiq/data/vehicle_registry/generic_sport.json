@@ -1,0 +1,23 @@
+{
+ "vehicle_id": "generic_sport_bike",
+ "category": "bike",
+ "body_type": "sport",
+ "fuel_type": "petrol",
+ "capabilities": {
+  "combustion_engine": true,
+  "electric_powertrain": false,
+  "hybrid_system": false,
+  "manual_transmission": true,
+  "manual_clutch": true,
+  "automatic_transmission": false,
+  "chain_drive": true,
+  "belt_drive": false,
+  "shaft_drive": false,
+  "abs": true,
+  "airbags": false,
+  "adas": false,
+  "turbocharger": false,
+  "fairing": true
+ },
+ "style": "sport"
+}

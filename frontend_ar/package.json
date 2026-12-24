@@ -1,0 +1,12 @@
+{
+  "name": "vehicleiq-ar",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "e2e": "node e2e/render.mjs"
+  },
+  "dependencies": { "three": "0.165.0" },
+  "devDependencies": { "@mediapipe/hands": "0.4.1675469240", "esbuild": "^0.25.0", "puppeteer-core": "^24.0.0", "@sparticuz/chromium": "^138.0.0" }
+}
